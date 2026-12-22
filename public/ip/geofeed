@@ -1,9 +1,0 @@
-###############################################################################
-# Self-published geofeed as defined in datatracker.ietf.org/doc/html/rfc8805
-# Nathan Moore (AS213801)
-###############################################################################
-
-# Routes
-44.30.111.0/24,US,US-CO,Loveland,80538
-2a12:bec4:15f0::/45,US,US-CO,Loveland,80538
-2a12:bec4:15f8::/45,US,US-CO,Loveland,80538
